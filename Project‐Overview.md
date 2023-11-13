@@ -33,15 +33,19 @@ https://github.com/OctoPrint/OctoPrint will likely give me much of my functional
 For my print queue system I will possibly incorporate a circular buffer of calls to print! 
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+Planned new content coverage...
+* Custom dbus services to handle printing queue
+* Custom services to handle power remote power control
+* Interfacing with other hardware over USB
+* Enabling interfacing with devices over web interfaces / servers
+* Bluetooth based wireless communication API's
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+N/A
 
 # Source Code Organization
-TBD: Modify the content below:
 
-Buildroot or Yocto Repository will be hosted at [TBD]
+Yocto Repository will be hosted at [TBD]
 
 ApplicationX code will be hosted in in a repository at [TBD]
 
