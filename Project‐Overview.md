@@ -1,5 +1,3 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
-
 # Overview
 The project will be a remote 3D printing server project with monitoring and timelapse capabilities! 
 The overall goal of this project is to have a remotely controllable raspberry pi 4 yocto server that me and my partner can control remotely, via our phones or other another PC, to start stop and monitor prints on my neptune 3 Max 3d printer! If I had to list my goals explicitly they would be the following...
@@ -45,9 +43,9 @@ N/A
 
 # Source Code Organization
 
-Yocto Repository will be hosted at [TBD]
+Yocto Repository will be hosted at https://github.com/cu-ecen-aeld/final-project-Nicholas-Buckley77
 
-ApplicationX code will be hosted in in a repository at [TBD]
+ApplicationX code will be hosted in in a repository at https://github.com/Nicholas-Buckley77/OctoPrint
 
 We request X additional repositories for application Y and Z.
 
